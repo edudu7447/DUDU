@@ -1,3 +1,7 @@
 # DUDU Agency — Eduardo Guamán
 
-Portfolio site for GitHub Pages. The workflow in `.github/workflows/pages.yml` publishes the root directory on pushes to `main`.
+Portafolio profesional de edición audiovisual, producción creativa con IA y proyectos web.
+
+Sitio publicado con GitHub Pages: https://edudu7447.github.io/DUDU/
+
+El flujo de `.github/workflows/pages.yml` despliega automáticamente el contenido de la raíz cuando se actualiza `main`.
