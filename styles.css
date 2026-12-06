@@ -35,4 +35,7 @@
 @keyframes halo{0%{transform:scale(.85);opacity:.8}80%,100%{transform:scale(1.55);opacity:0}}
 @media(max-width:800px){.tool-group{grid-template-columns:1fr;gap:10px}.tool-category{padding-top:0}.whatsapp-float{right:17px;bottom:17px;width:58px;height:58px}}
 @media(max-width:560px){.play-mark{width:180px;transform:translateY(-27px) rotate(-3deg)}.art-name{top:77%;font-size:35px}.project-image,.project-featured .project-image{aspect-ratio:4/3;min-height:0;height:auto}.project-image img{position:absolute;inset:0}.toolkit .section-heading{display:block}.tool-wordmark{font-size:11px;padding:8px 10px}}
+.project-image.landscape-poster{aspect-ratio:16/9;min-height:0;background:#111}
+.landscape-poster img{object-fit:cover;object-position:center 50%}
+@media(max-width:560px){.project-image.landscape-poster{aspect-ratio:16/9}}
 
