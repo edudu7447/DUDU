@@ -40,44 +40,53 @@
     <section class="work section-wrap" id="trabajo">
       <div class="section-heading"><div><p class="eyebrow">SELECCIÓN DE TRABAJOS <span>2025—26</span></p><h2>Hecho para<br><em>sentirse.</em></h2></div><p class="section-note">Cada proyecto es una mezcla distinta de narrativa, imagen, ritmo y tecnología.</p></div>
       <div class="project-grid">
-        <article class="project project-featured" data-video="media/video/riopoker10k-seedance.mp4" data-poster="media/poster-seedance.jpg">
-          <button class="project-image" aria-label="Reproducir RioPoker10K"><img src="media/poster-seedance.jpg" alt="Retrato cinematográfico de una figura histórica, proyecto RioPoker10K"><span class="play-button">▶</span><span class="project-index">01 — AI FILM</span></button>
+        <article class="project project-featured">
+          <button class="project-image portrait-thumb" data-compare-trigger aria-label="Abrir comparativa RioPoker10K: Blender y Seedance"><img src="media/poster-seedance.jpg" alt="Retrato cinematográfico de una figura histórica, proyecto RioPoker10K"><span class="play-button">↔</span><span class="project-index">01 — COMPARATIVA BLENDER + IA</span></button>
           <div class="project-meta"><div><h3>RioPoker10K</h3><p>Blender · Seedance 2.5 · Edición</p></div><span class="project-arrow">↗</span></div>
           <p class="project-desc">Una referencia 3D creada en Blender guía la generación visual con IA. El resultado se amplía después con una edición más larga.</p>
-          <button class="process-toggle" data-process>Ver referencia Blender <span>＋</span></button>
-          <div class="process-panel"><video controls preload="none" playsinline poster="media/blender-preview.jpg"><source src="media/video/riopoker10k-blender.mp4" type="video/mp4"></video><small>Video modelo creado en Blender · 00:30</small></div>
+          <button class="process-toggle" data-compare-toggle aria-expanded="false">Comparar Blender y Seedance <span>＋</span></button>
+          <section class="compare-panel" aria-label="Comparación sincronizada de videos">
+            <div class="compare-heading"><div><span class="tool-category">REFERENCIA 3D / RESULTADO FINAL</span><h4>Del modelo al plano final</h4></div><span class="compare-length">30 s ↔ 43,8 s</span></div>
+            <div class="compare-controls"><button type="button" data-compare-play>▶ Reproducir juntos</button><button type="button" data-compare-reset>↺ Reiniciar</button><span data-compare-clock>00:00 / 00:44</span></div>
+            <input class="compare-seek" type="range" min="0" max="43.84" step="0.05" value="0" aria-label="Buscar en ambos videos">
+            <div class="compare-grid">
+              <div class="compare-view"><div class="compare-label"><span>01</span><strong>BLENDER</strong><small>Referencia 3D · 00:30</small></div><video data-compare-video="reference" playsinline preload="metadata" muted poster="media/blender-preview.jpg"><source src="media/video/riopoker10k-blender.mp4" type="video/mp4"></video></div>
+              <div class="compare-view"><div class="compare-label"><span>02</span><strong>BLENDER + SEEDANCE</strong><small>Generación y edición final · 00:43</small></div><video data-compare-video="final" playsinline preload="metadata" poster="media/poster-seedance.jpg"><source src="media/video/riopoker10k-seedance.mp4" type="video/mp4"></video></div>
+            </div>
+            <p class="compare-note">Los videos avanzan juntos. Al terminar la referencia de Blender, la edición final continúa hasta completar su duración.</p>
+          </section>
         </article>
         <article class="project" data-video="media/video/rio10k-motion.mp4" data-poster="media/poster-rio10k.jpg">
-          <button class="project-image" aria-label="Reproducir animación promocional Rio10K"><img src="media/poster-rio10k.jpg" alt="Afiche animado del torneo RioPoker10K"><span class="play-button">▶</span><span class="project-index">02 — MOTION DESIGN</span></button>
+          <button class="project-image portrait-thumb" aria-label="Reproducir animación promocional Rio10K"><img src="media/poster-rio10k.jpg" alt="Afiche animado del torneo RioPoker10K"><span class="play-button">▶</span><span class="project-index">02 — MOTION DESIGN</span></button>
           <div class="project-meta"><div><h3>Una idea en movimiento</h3><p>Diseño promocional · Animación vertical</p></div><span class="project-arrow">↗</span></div>
         </article>
         <article class="project" data-video="media/video/urbalia-promo.mp4" data-poster="media/poster-property.jpg">
-          <button class="project-image" aria-label="Reproducir demostración web Urbalía"><img src="media/poster-property.jpg" alt="Demostración de Urbalía en un teléfono con una propiedad en 3D"><span class="play-button">▶</span><span class="project-index">03 — REAL ESTATE</span></button>
+          <button class="project-image portrait-thumb" aria-label="Reproducir demostración web Urbalía"><img src="media/poster-property.jpg" alt="Demostración de Urbalía en un teléfono con una propiedad en 3D"><span class="play-button">▶</span><span class="project-index">03 — REAL ESTATE</span></button>
           <div class="project-meta"><div><h3>Urbalía en 3D</h3><p>Promoción inmobiliaria · Experiencia digital</p></div><span class="project-arrow">↗</span></div>
         </article>
         <article class="project project-wide" data-video="media/video/property-aerial.mp4" data-poster="media/poster-urbalia.jpg">
-          <button class="project-image" aria-label="Reproducir video aéreo de propiedad"><img src="media/poster-urbalia.jpg" alt="Vista aérea de una propiedad con cancha rodeada de vegetación"><span class="play-button">▶</span><span class="project-index">04 — REAL ESTATE</span></button>
+          <button class="project-image portrait-thumb" aria-label="Reproducir video aéreo de propiedad"><img src="media/poster-urbalia.jpg" alt="Vista aérea de una propiedad con cancha rodeada de vegetación"><span class="play-button">▶</span><span class="project-index">04 — REAL ESTATE</span></button>
           <div class="project-meta"><div><h3>Vivir el entorno</h3><p>Video inmobiliario · Toma aérea</p></div><span class="project-arrow">↗</span></div>
         </article>
         <article class="project" data-video="media/video/riopoker-marble.mp4" data-poster="media/poster-riopoker-marble.jpg">
-          <button class="project-image" aria-label="Reproducir pieza cinematográfica Rio10K"><img src="media/poster-riopoker-marble.jpg" alt="Figura de mármol emerge entre fragmentos de piedra con la marca Rio10K"><span class="play-button">▶</span><span class="project-index">05 — AI CINEMATIC</span></button>
+          <button class="project-image portrait-thumb" aria-label="Reproducir pieza cinematográfica Rio10K"><img src="media/poster-riopoker-marble.jpg" alt="Figura de mármol emerge entre fragmentos de piedra con la marca Rio10K"><span class="play-button">▶</span><span class="project-index">05 — AI CINEMATIC</span></button>
           <div class="project-meta"><div><h3>Rio10K: revelación en mármol</h3><p>Concepto cinematográfico · Video vertical</p></div><span class="project-arrow">↗</span></div>
         </article>
         <article class="project" data-video="media/video/riopoker-variant.mp4" data-poster="media/poster-riopoker-variant.jpg">
-          <button class="project-image" aria-label="Reproducir otra pieza RioPoker10K"><img src="media/poster-riopoker-variant.jpg" alt="Retrato de jugador emerge entre fragmentos de mármol en RioPoker10K"><span class="play-button">▶</span><span class="project-index">06 — AI MOTION</span></button>
+          <button class="project-image portrait-thumb" aria-label="Reproducir otra pieza RioPoker10K"><img src="media/poster-riopoker-variant.jpg" alt="Retrato de jugador emerge entre fragmentos de mármol en RioPoker10K"><span class="play-button">▶</span><span class="project-index">06 — AI MOTION</span></button>
           <div class="project-meta"><div><h3>RioPoker10K: aparición</h3><p>Generación visual · Animación vertical</p></div><span class="project-arrow">↗</span></div>
         </article>
         <article class="project" data-video="media/video/immune-explainer.mp4" data-poster="media/poster-immune.jpg">
-          <button class="project-image" aria-label="Reproducir explicador animado del sistema inmune"><img src="media/poster-immune.jpg" alt="Animación educativa de un sistema de defensa inmune"><span class="play-button">▶</span><span class="project-index">07 — EXPLAINER</span></button>
+          <button class="project-image portrait-thumb" aria-label="Reproducir explicador animado del sistema inmune"><img src="media/poster-immune.jpg" alt="Animación educativa de un sistema de defensa inmune"><span class="play-button">▶</span><span class="project-index">07 — EXPLAINER</span></button>
           <div class="project-meta"><div><h3>Dentro de las defensas</h3><p>Explicador animado · Ciencia para redes</p></div><span class="project-arrow">↗</span></div>
         </article>
         <article class="project" data-video="media/video/family-lifestyle.mp4" data-poster="media/poster-family.jpg">
-          <button class="project-image" aria-label="Reproducir escena lifestyle familiar"><img src="media/poster-family.jpg" alt="Pareja comparte un momento en casa"><span class="play-button">▶</span><span class="project-index">08 — LIFESTYLE</span></button>
+          <button class="project-image portrait-thumb" aria-label="Reproducir escena lifestyle familiar"><img src="media/poster-family.jpg" alt="Pareja comparte un momento en casa"><span class="play-button">▶</span><span class="project-index">08 — LIFESTYLE</span></button>
           <div class="project-meta"><div><h3>Una pausa juntos</h3><p>Escena lifestyle · Narrativa de marca</p></div><span class="project-arrow">↗</span></div>
         </article>
         <article class="project project-wide" data-video="media/video/football-social.mp4" data-poster="media/poster-football.jpg">
           <button class="project-image landscape-poster" aria-label="Reproducir video sobre fútbol y oportunidades"><img src="media/poster-football.jpg" alt="Cancha de fútbol vista desde arriba con mensaje sobre oportunidades"><span class="play-button">▶</span><span class="project-index">09 — SOCIAL VIDEO</span></button>
-          <div class="project-meta"><div><h3>El deporte construye oportunidades</h3><p>Video social · Fútbol · Formato horizontal</p></div><span class="project-arrow">↗</span></div>
+          <div class="project-meta"><div><h3>Puerto Napo</h3><p>Video social · Fútbol · Formato horizontal</p></div><span class="project-arrow">↗</span></div>
         </article>
       </div>
       <p class="portfolio-note">Muestras seleccionadas de trabajos propios. Las fichas y atribuciones se completarán con el contexto de cada proyecto.</p>
