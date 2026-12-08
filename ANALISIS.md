@@ -15,10 +15,10 @@ Fecha: 6 de diciembre de 2026. Alcance: archivos disponibles en la carpeta del p
   - `WhatsApp Video 2026-12-06 at 3.36.38 PM.mp4` (478 × 850, 24 fps, 71,92 s): animación explicativa vertical con representación de bacterias/glóbulos blancos y subtítulos. Clasificación: video educativo o de divulgación; confirmar tema, proceso y fuentes.
   - `WhatsApp Video 2026-12-06 at 3.36.50 PM.mp4` (478 × 850, 30 fps, 34,70 s): escena familiar cálida compartiendo comida en casa. Clasificación: narrativa lifestyle/posible anuncio; no atribuir producto o marca sin contexto.
   - `WhatsApp Video 2026-12-06 at 3.36.51 PM.mp4` (478 × 850, 50 fps, 37,26 s): retrato de una figura de jugador de Rio10K emergiendo entre fragmentos de mármol. Clasificación: pieza vertical de generación visual/motion; confirmar si es una variante del caso RioPoker10K o un trabajo independiente.
-- `WhatsApp Video 2026-12-06 at 3.37.48 PM.mp4` (848 × 478, 60 fps, 84,11 s): video horizontal de una cancha de fútbol con narración/subtítulos sobre las oportunidades que crea el deporte. Clasificación: video social/deportivo; no confundir con el institucional de Puerto Napo.
+- `WhatsApp Video 2026-12-06 at 3.37.48 PM.mp4` (848 × 478, 60 fps, 84,11 s): video horizontal de fútbol, confirmado por Eduardo como institucional para la Junta Parroquial de Puerto Napo. El original se reproduce correctamente; la copia publicada antes estaba dañada.
 - Se extrajeron fotogramas de muestra de estos cinco videos. Las categorías se basan en esas imágenes de muestra; revisar cada montaje completo para cerrar los títulos y descripciones.
 - El video horizontal `TRABAJOS EDUARDO/neymar.mp4` (1920 × 1080, 30 fps, 272,37 s) se añadió como muestra de narrativa audiovisual de larga duración. Se preparó una copia web optimizada y una miniatura horizontal independiente. Título provisional de portafolio: “Neymar: historia visual”; confirmar el contexto/tema exacto antes de añadir más detalles.
-- Eduardo aclara que `video4931536764151006779.mp4` corresponde al video institucional para la Junta Parroquial de Puerto Napo. El original está en formato vertical (1080 × 1920) y debe quedar al final de la galería.
+- `video4931536764151006779.mp4` (1080 × 1920, 60 fps, 36,12 s) es un video vertical distinto de Real Estate; no usarlo en la ficha de Puerto Napo.
 - Aún no hay pares de material original y resultado final claramente identificados, proyectos de edición, registros adicionales de automatización, muestras de audio independientes ni currículum.
 - FFmpeg y FFprobe están disponibles. Se usaron para analizar los cinco videos, inspeccionar la imagen y extraer fotogramas representativos. No se alteraron los archivos originales.
 - La carpeta `build` contiene material local de firma. Debe excluirse de cualquier repositorio público; no compartir claves, contraseñas ni credenciales. Los originales y archivos de compilación no se modificaron.
@@ -32,7 +32,7 @@ Fecha: 6 de diciembre de 2026. Alcance: archivos disponibles en la carpeta del p
 | Logotipo e icono de Urbalía | Identidad presente en la aplicación | No atribuir su diseño a Eduardo sin confirmación. No utilizar públicamente sin autorización. |
 | Perfil entregado | Contexto para redactar presentación y capacidades | Declaración del usuario, no evidencia de proyectos, clientes o resultados. Respetar los niveles indicados y presentar 3D como producción asistida y automatizada. |
 
-**Selección preliminar actualizada:** además del video institucional vertical de Puerto Napo y los otros materiales ya clasificados, se añadió “Neymar: historia visual”, un video narrativo horizontal de 4:32. Mantener los formatos originales en las miniaturas y dejar Puerto Napo como último proyecto. Revisar contexto, autoría y permisos para cerrar las descripciones.
+**Selección preliminar actualizada:** además del video institucional horizontal de Puerto Napo y los otros materiales ya clasificados, se añadió “Neymar: historia visual”, un video narrativo horizontal de 4:32. Mantener los formatos originales en las miniaturas y dejar Puerto Napo como último proyecto. Revisar contexto, autoría y permisos para cerrar las descripciones.
 
 ## Showreel propuesto: 30–45 segundos
 
